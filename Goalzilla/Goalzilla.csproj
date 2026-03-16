@@ -5,7 +5,7 @@
     <UserSecretsId>8386e3e5-5127-48de-af74-49e4ae8a3b44</UserSecretsId>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="9.0.0" />
+    <PackageReference Include="AutoMapper" Version="15.1.1" />
     <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="7.0.0" />
     <PackageReference Include="CSharpFunctionalExtensions" Version="2.8.0" />
     <PackageReference Include="FluentValidation" Version="8.6.2" />
